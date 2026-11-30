@@ -3,7 +3,7 @@ title: "Garage Door Controller"
 github: "https://github.com/zacianculovici/Garage-Door-Controller"
 description: "An ESP32-C3 based bluetooth controller for an old B\u0026D roller door that was being dicky."
 created_at: "2026-10-23"
-total_time: "23h 12m"
+total_time: "23h 36m"
 ---
 
 # October 23, 2026: Begun schematic with most components
@@ -315,3 +315,19 @@ In this session I wrote the bulk of my README, without images, detailing inspira
 Timelapse: https://lapse.hackclub.com/timelapse/XiISGWgdYC5D
 
 **Total time spent: 1h 12m**
+
+# November 30, 2026: Added USB protection diode
+<!-- fabricate:entry 4235 -->
+
+## Devlog #21
+_So_ I showed Google Gemini a screenshot of my schematic just as a quick sanity check while I am waiting for my design, and it told me that I had missed an important thing: **a USB protection diode**. _Apparently_ if you don't have one, then you can get current backflow from ```Vin``` to USB, damaging your USB port. (I looked it up after) 
+<br>
+This session I simply added this, re-ran DRC, re-exported my gerbers and my BOM. Here is the diode. 
+![](https://fabricate.hackclub-assets.com/6a4af24d4f2d1997fc99472c34f8b875d8d421da6abb86d6741b8ec5a900c4f5/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/34a91fe26c23c41d53b18e1c0ce0a7aa02a921f5fc874e638644d40e989bbfb0/image-png/image.png)
+
+_P.S. This only added **literally** 50c AUD to the cost if you're wondering._
+
+Timelapse: https://lapse.hackclub.com/timelapse/RmGvDql4Lsrz
+
+**Total time spent: 24m**
