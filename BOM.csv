@@ -1,4 +1,5 @@
 Part,Type,Quantity,Unit price (AUD),Line total (AUD),Link,Vendor,Funding,Notes,Quantity Needed,Value,LCSC
+D1,Part,20,0.0297,0.594,https://jlcpcb.com/parts/componentSearch?searchTxt=C22466377,JLCPCB,Grant,,1,B1040W,C22466377
 "C2,C5",Part,20,0.029,0.58,https://jlcpcb.com/parts/componentSearch?searchTxt=C15525,JLCPCB,Grant,,2,10uF,C15525
 "SW1,SW3",Part,14,0.0761,1.0654,https://jlcpcb.com/parts/componentSearch?searchTxt=C720477,JLCPCB,Grant,,2,"BOOT,RST",C720477
 "C19,C21",Part,20,0.0037,0.074,https://jlcpcb.com/parts/componentSearch?searchTxt=C1547,JLCPCB,Grant,,2,12pF,C1547
@@ -24,4 +25,4 @@ Lid,3D printed,1,0.73,0.73,https://jlc3dp.com,JLC3DP,Grant,,1,,
 Shipping,Shipping,2,2.22,4.44,https://jlcpcb.com,Global Standard Direct Line,Grant,,2,,
 Heatset Insert,Part,2,0,0,,Me,Already own,,2,M3x5x4,
 Bolt,Part,2,0,0,,Me,Already own,,2,M3x8,
-Total,,,,35.51,,,,,,,
+Total,,,,36.316,,,,,,,
